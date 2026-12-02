@@ -5,7 +5,7 @@ source you have installed, pulls certificate transparency logs into their own ou
 resolves and probes the results, and collects supporting recon data (live web, IPs,
 ASN, open ports, takeover checks, screenshots).
 
-Any tool that isn't installed is skipped with a notice — the script never hard-fails
+Any tool that is not installed is skipped with a notice. The script never hard-fails
 on a missing binary.
 
 ## Output
