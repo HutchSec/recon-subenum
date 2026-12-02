@@ -1,0 +1,15 @@
+# Scan output
+recon_*/
+
+# Local resolver lists and wordlists
+resolvers.txt
+*.wordlist
+
+# Secrets
+.env
+
+# OS and editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
